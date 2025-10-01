@@ -12,3 +12,5 @@ class Config:
     JWT_SECRET_KEY = os.environ.get('JWT_SECRET_KEY')
     ACCESS_TOKEN_EXPIRE_MINUTES = 60*24 # 1 hour in minutes
     ALGORITHM = os.getenv('ALGORITHM')
+    ADMIN_EMAIL = os.getenv("ADMIN_EMAIL")
+    ADMIN_PASSWORD = os.getenv("ADMIN_PASSWORD")
