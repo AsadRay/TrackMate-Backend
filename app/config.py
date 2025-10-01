@@ -4,7 +4,7 @@ from dotenv import load_dotenv
 load_dotenv()
 
 class Config:
-    SQLALCHEMY_DATABASE_URI = os.getenv('DATABASE_URL')  # e.g., postgresql://user:pass@localhost/dbname
+    SQLALCHEMY_DATABASE_URI = os.getenv('DATABASE_URL',"postgresql://postgres:123@localhost/taskproject")  
     SQLALCHEMY_TRACK_MODIFICATIONS = False
     CLOUDINARY_NAME = os.getenv('CLOUDINARY_NAME')
     CLOUDINARY_API_KEY = os.getenv('CLOUDINARY_API_KEY')
