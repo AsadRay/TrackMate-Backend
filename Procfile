@@ -1,1 +1,2 @@
-web: gunicorn run:main
+release: flask db upgrade
+web: gunicorn run:app
